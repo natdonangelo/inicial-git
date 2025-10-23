@@ -207,6 +207,48 @@ git switch main
 git merge dev
 git log --oneline --graph
 ```
+## 17. Como integrar o Git Local ao GitHub 
+
+```bash
+git clone https://github.com/usuario/nome-do-repositorio.git
+git add .
+git commit -m "Descrição das alterações realizadas"
+git push -u origin main
+
+```
+
+## 18. Como adicionar colaboradores ao repositório privado
+Passo 1 – Acesse o repositório no GitHub
+
+Entre em https://github.com
+ e vá até o seu repositório.
+
+🔹 Passo 2 – Vá em “Settings” (Configurações)
+
+No menu do lado direito, clique em ⚙️ Settings.
+
+🔹 Passo 3 – Selecione “Collaborators”
+
+Clique em Collaborators (ou Manage access).
+
+Depois, clique em Add people.
+
+🔹 Passo 4 – Convide o colaborador
+
+Digite o nome de usuário ou e-mail GitHub da pessoa.
+
+Escolha a função (geralmente “Write” para permitir commits).
+
+Clique em Add ou Send Invitation.
+
+## 19. Como usar o GitFluence
+O GitFluence é uma ferramenta online desenvolvida para auxiliar programadores e estudantes a encontrarem os comandos corretos do Git de maneira rápida e prática. Ela funciona como um gerador de comandos inteligente, ideal para quem ainda está aprendendo ou quer confirmar a sintaxe de alguma operação no Git.
+
+Para utilizá-la, basta acessar o site gitfluence.com
+ e digitar em linguagem comum o que se deseja fazer, como por exemplo “criar uma nova branch”, “fazer um commit” ou “enviar alterações para o GitHub”. Em poucos segundos, a plataforma mostra o comando exato que deve ser usado no terminal.
+
+O GitFluence é especialmente útil em atividades de estudo e em ambientes colaborativos, pois ajuda a tornar o uso do Git mais acessível, intuitivo e ágil, evitando erros e economizando tempo no processo de versionamento de código.
+
 
 ---
 
